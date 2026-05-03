@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+</head>
+<script>
+    let cm = prompt("변환할 센티미터(cm)를 입력해 주세요:");
+    let totalinches = cm / 2.54 ;
+    let feet = (totalinches / 12);
+    let inches = (totalinches % 12).toFixed(1);
+
+    let redius = prompt("원기둥의 반지름을 입력하시오(cm): ");
+    let height = prompt("원기둥의 높이를 입력하시오.(cm): ");
+    let volume = redius * redius * 3.14 * height;
+
+    let num = prompt("네 자리 정수를 입력하세요:");
+    let thousands = parseInt(num / 1000);
+    let hundreds = parseInt((num % 1000) / 100);
+    let tens = parseInt((num % 100) / 10);
+    let ones = num % 10;
+
+
+    alert(cm + "cm는 " + feet + "feet고 " + inches + "inches입니다.");
+
+    alert("원기둥의 부피는 " + volume + "입니다.")
+
+
+alert("천의 자리: " + thousands + 
+      "\n백의 자리: " + hundreds + 
+      "\n십의 자리: " + tens + 
+      "\n일의 자리: " + ones); 
+</script>
+<body>
+    
+</body>
+</html>
